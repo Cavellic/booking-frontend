@@ -1,0 +1,65 @@
+.create-event {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: solid blue thin;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(100, 152, 253, 0.6);
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(142, 142, 250));
+    padding: 15px;
+}
+
+.event-title {
+    text-align: center;
+    color: navy;
+}
+
+.create-form {
+    text-align: center;
+}
+
+.child {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    border-radius: 8px;
+    border: solid thin rgb(144, 144, 205);
+    outline: none;
+}
+
+.input:focus{
+    box-shadow: 0 0 0 3px rgba(350, 98%, 64%, 0.3);
+}
+
+input {
+    height: 35px;
+}
+
+textarea{
+    height: 80px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.btn{
+    margin-top: 30px;
+    width: 30%;
+    padding: 10px 8px 10px 8px;
+    background: linear-gradient(to right, rgb(100, 100, 244), rgb(102, 37, 215));
+    border: none;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.btn:hover{
+    background: linear-gradient(to right, blue, red);
+    cursor: pointer;
+    color: #ffff;
+    transition: 1.7s all;
+}

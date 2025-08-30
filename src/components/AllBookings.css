@@ -1,0 +1,143 @@
+.beat-loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: transparent;
+}
+
+.beat-loader {
+    display: flex;
+    gap: 8px;
+}
+.beat-loader div {
+    width: 14px;
+    height: 14px;
+    background: #1e1e97;
+    border-radius: 50%;
+    animation: beat-bounce 0.6s infinite alternate;
+}
+.beat-loader div:nth-child(2) {
+    animation-delay: 0.2s;
+}
+.beat-loader div:nth-child(3) {
+    animation-delay: 0.4s;
+}
+@keyframes beat-bounce {
+    to {
+        transform: translateY(-12px);
+        opacity: 0.7;
+    }
+}
+
+.all-bookings-card {
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(56, 82, 215, 0.9);
+    overflow-x: auto;
+    background: linear-gradient(135deg, #f8fafc 60%, #e0e7ff 100%);
+    border: none;
+}
+
+.card-header {
+    margin-left: auto;
+    margin-right: auto;
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+    border-radius: 16px 16px 0 0 !important;
+    letter-spacing: 1px;
+    border: none;
+    padding: 10px;
+}
+
+.all-bookings-header {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    border-spacing: 0 6px !important;
+    border-collapse: separate !important;
+}
+
+.table tbody tr {
+    box-shadow: 0 2px 8px rgba(44, 17, 17, 0.04);
+}
+
+.table thead th {
+    background: #2575fc;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+
+.table tbody tr:nth-child(even) {
+    background: #f1f5fa;
+}
+
+.table tbody tr:nth-child(odd) {
+    background: #fff;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    border: none;
+    padding: 16px 12px !important;
+    font-size: 1rem;
+}
+
+.badge.bg-primary {
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 0.95em;
+}
+
+.badge.bg-info {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #222;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 0.95em;
+}
+
+@media (max-width: 600px) {
+    .all-bookings-card {
+        padding: 0;
+        margin: 0 -8px;
+        border-radius: 0;
+    }
+    .container.mt-4 {
+        padding: 0 2px;
+    }
+    table {
+        font-size: 13px;
+    }
+    th, td {
+        padding: 10px 6px !important;
+        font-size: 0.95rem;
+    }
+    .card-header {
+        font-size: 1.1rem;
+        padding: 10px 6px;
+    }
+}
